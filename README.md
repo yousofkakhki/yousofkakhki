@@ -1,5 +1,5 @@
 # Hi there 👋 this is Yousef Kakhki
-[![yousefkakhki github stats](https://github-readme-stats.vercel.app/api?username=yousefkakhki&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github.com/yousefkakhki)
+[![yousefkakhki github stats](https://github-readme-stats.vercel.app/api?username=yousofkakhki&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github.com/yousofkakhki)
 
 ## Profile Summary
 [cite_start]Senior Software Engineer and **Technical Lead** with deep expertise in architecting and deploying **secure, high-performance back-end systems**[cite: 8]. [cite_start]My career is focused on the **FinTech and blockchain space**, with a proven track record of building P2P crypto trading platforms, managing the full DevOps lifecycle, and leading teams[cite: 9].
