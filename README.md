@@ -1,49 +1,24 @@
-# Hi there 👋 this is Yousef Kakhki
-[![yousefkakhki github stats](https://github-readme-stats.vercel.app/api?username=yousofkakhki&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github.com/yousofkakhki)
+# Yousef Kakhki
 
-## Profile Summary
-[cite_start]Senior Software Engineer and **Technical Lead** with deep expertise in architecting and deploying **secure, high-performance back-end systems**[cite: 8]. [cite_start]My career is focused on the **FinTech and blockchain space**, with a proven track record of building P2P crypto trading platforms, managing the full DevOps lifecycle, and leading teams[cite: 9].
+**Senior Backend Engineer & Technical Lead** · Tehran, Iran
 
----
+I build backend systems for payments and live media. A question I often start with is what the system should do when a dependency stops responding.
 
-## Specialties and Current Focus
-- [cite_start]💻 **Back-end Systems**: Specializing in Node.js, low-level system optimization, and building scalable infrastructure for data-intensive applications[cite: 10, 31].
-- [cite_start]🔗 **FinTech & Blockchain**: Expertise in P2P crypto trading systems, Web3.js, Ethereum, and Hyperledger Sawtooth[cite: 9, 31].
-- [cite_start]🧠 **Technical Leadership**: Leading technical operations, managing a team, and overseeing the entire IT and DevOps lifecycle (server administration, security, CI/CD)[cite: 20].
+[Portfolio](https://kakhki.me/en) · [Résumé](https://kakhki.me/files/yousef-kakhki-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/yousefkakhki/) · [Email](mailto:m@kakhki.ir)
 
----
+## Engineering decisions
 
-## Core Skills and Technologies
+| Project | Decision | Tools |
+| --- | --- | --- |
+| [Payment gateway](https://kakhki.me/en/projects/crypto-fiat-payment-gateway) | I saved each payment intent before contacting a provider. Retries could reuse that record, and operators could reconcile delayed replies. | Node.js, REST |
+| [Live classroom](https://kakhki.me/en/projects/honar-amoozesh-live-classroom) | I reserved two-way connections for teachers and approved speakers. Viewers watched the lesson with a short delay. | WebRTC, HLS, NGINX |
+| [Investment analytics](https://kakhki.me/en/projects/investment-analytics-platform) | I moved portfolio calculations into backend services and exposed partial or stale results through the API. | TypeScript, Node.js |
+| [Interactive hologram](https://kakhki.me/en/projects/ai-hologram-realtime-backend) | I led the integration of pose estimation and projection control. The renderer could hold the display steady if the camera feed dropped. | Python, FastAPI, WebSocket |
 
-| Category | Skills |
-| :--- | :--- |
-| **Backend** | [cite_start]Node.js, TypeScript, JavaScript, REST APIs, MongoDB, NoSQL, Microservices, Python [cite: 31] |
-| **Blockchain** | [cite_start]Crypto Trading Systems, Web3.js, Ethereum, Hyperledger Sawtooth [cite: 31] |
-| **DevOps & IT** | [cite_start]Linux, CI/CD (Jenkins), Docker, Server Administration, Network Security [cite: 32] |
-| **Systems** | [cite_start]C, Bash Scripting, Linux Kernel Customization, AOSP [cite: 32] |
-| **Leadership** | [cite_start]Team Leadership & Growth, Agile (Scrum), Technical Project Management [cite: 32] |
+At Capitalino I led a four-person software and AI team. Our hologram installation won **Best Booth at ITEX 2024**.
 
----
+## Recent work
 
-## What i know
-Here are some of the technologies that power my work:
+At Damirat Steel, I built [four publishing and market reporting workflows](https://kakhki.me/en/projects/damirat-steel-n8n-automation) with n8n and PostgreSQL. I also adapted a [Codex workspace for the team](https://kakhki.me/en/projects/damirat-steel-codex-workspace). In [my Persian-language fork](https://github.com/yousofkakhki/codex-mobile-persian), Persian messages read right to left while code and file paths stay left to right.
 
-![Node.js](https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg)
-![TypeScript](https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg)
-![JavaScript](https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg)
-![MongoDB](https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg)
-![Python](https://www.vectorlogo.zone/logos/python/python-icon.svg)
-![Linux](https://www.vectorlogo.zone/logos/linux/linux-icon.svg)
-![Jenkins](https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg)
-![Docker](https://www.vectorlogo.zone/logos/docker/docker-icon.svg)
-![Ethereum](https://www.vectorlogo.zone/logos/ethereum/ethereum-icon.svg)
-![C](https://www.vectorlogo.zone/logos/c/c-icon.svg)
-![Bash](https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg)
-
----
-
-## How to reach me
-
-[cite_start]**LinkedIn**: [in/yousefkakhki](https://linkedin.com/in/yousefkakhki/) [<img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-tile.svg" width="32">](https://linkedin.com/in/yousefkakhki/) [cite: 7]
-[cite_start]**Email**: me@kakhki.ir [<img src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" width="32">](mailto:me@kakhki.ir) [cite: 2]
-[cite_start]**Website**: kakhki.ir [<img src="https://www.vectorlogo.zone/logos/website/website-icon.svg" width="32">](https://kakhki.ir) [cite: 4]
+I’m interested in senior backend engineering and hands-on technical leadership, including remote work and employer-supported relocation to Germany, the Netherlands or Canada.
