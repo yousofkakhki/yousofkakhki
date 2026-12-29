@@ -4,7 +4,7 @@
 
 I build backend systems for payments and live media. A question I often start with is what the system should do when a dependency stops responding.
 
-[Portfolio](https://kakhki.me/en) · [Résumé](https://kakhki.me/files/yousef-kakhki-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/yousefkakhki/) · [Email](mailto:m@kakhki.ir)
+[Portfolio](https://kakhki.me/en) · [Résumé](https://kakhki.me/files/yousef-kakhki-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/yousefkakhki/) · [Email](mailto:me@kakhki.me)
 
 ## Engineering decisions
 
