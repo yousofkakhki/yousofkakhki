@@ -6,6 +6,10 @@ I build backend systems for payments and live media. A question I often start wi
 
 [Portfolio](https://kakhki.me/en) · [Résumé](https://kakhki.me/files/yousef-kakhki-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/yousefkakhki/) · [Email](mailto:me@kakhki.me)
 
+## Payment Recovery Lab
+
+[Run the TypeScript and PostgreSQL demo](https://github.com/yousofkakhki/payment-recovery-lab) to see what happens when a payment provider records a charge but its reply never arrives. The simulator lets you retry the request and recover the original receipt. The 12 integration tests include 24 concurrent submissions with the same key and a worker failure after the provider commits.
+
 ## Engineering decisions
 
 | Project | Decision | Tools |
